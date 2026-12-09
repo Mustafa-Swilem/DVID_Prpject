@@ -1,8 +1,16 @@
 # 🚗 DVLD – Driving & Vehicle License Department
 
-\<p align="center">   \<strong>A C# Windows Forms Desktop Application for Managing Driving License Services\</strong> \</p>
+<p align="center">
+  <strong>A C# Windows Forms Desktop Application for Managing Driving License Services</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/C%23-Programming-purple?logo=csharp](https://img.shields.io/badge/C%23-Programming-purple?logo=csharp)" />   \<img src="[https://img.shields.io/badge/.NET-Windows%20Forms-512BD4?logo=dotnet](https://img.shields.io/badge/.NET-Windows%20Forms-512BD4?logo=dotnet)" />   \<img src="[https://img.shields.io/badge/Database-SQL%20Server-red?logo=microsoftsqlserver](https://img.shields.io/badge/Database-SQL%20Server-red?logo=microsoftsqlserver)" />   \<img src="[https://img.shields.io/badge/Data%20Access-ADO.NET-blue](https://img.shields.io/badge/Data%20Access-ADO.NET-blue)" />   \<img src="[https://img.shields.io/badge/Architecture-Three--Layer-success](https://img.shields.io/badge/Architecture-Three--Layer-success)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/C%23-Programming-purple?logo=csharp" />
+  <img src="https://img.shields.io/badge/.NET-Windows%20Forms-512BD4?logo=dotnet" />
+  <img src="https://img.shields.io/badge/Database-SQL%20Server-red?logo=microsoftsqlserver" />
+  <img src="https://img.shields.io/badge/Data%20Access-ADO.NET-blue" />
+  <img src="https://img.shields.io/badge/Architecture-Three--Layer-success" />
+</p>
 
 ---
 
@@ -31,15 +39,15 @@ The application uses Microsoft SQL Server for database management and ADO.NET fo
 
 ## 🛠️ Technologies Used
 
-| Technology               | Description                                |
-| ------------------------ | ------------------------------------------ |
-| C#                       | Main programming language                  |
-| Windows Forms            | Desktop User Interface                     |
-| SQL Server               | Relational Database Management             |
-| ADO.NET                  | Database Connectivity and Operations       |
-| OOP                      | Object-Oriented Programming                |
+| Technology | Description |
+|---|---|
+| C# | Main programming language |
+| Windows Forms | Desktop User Interface |
+| SQL Server | Relational Database Management |
+| ADO.NET | Database Connectivity and Operations |
+| OOP | Object-Oriented Programming |
 | Three-Layer Architecture | Separation of Application Responsibilities |
-| Visual Studio            | Development Environment                    |
+| Visual Studio | Development Environment |
 
 ---
 
@@ -68,7 +76,6 @@ The project follows **Three-Layer Architecture**, separating the application int
 ### 1. Presentation Layer (DVLD)
 
 Responsible for:
-
 - Displaying Windows Forms interfaces.
 - Handling user interactions.
 - Presenting application data.
@@ -76,7 +83,6 @@ Responsible for:
 ### 2. Business Logic Layer (DVLD_Buisness)
 
 Responsible for:
-
 - Implementing business rules.
 - Processing application operations.
 - Coordinating between the presentation and data access layers.
@@ -84,7 +90,6 @@ Responsible for:
 ### 3. Data Access Layer (DVLD_DataAccess)
 
 Responsible for:
-
 - Connecting to SQL Server.
 - Executing database operations.
 - Retrieving, inserting, updating, and deleting records using ADO.NET.
@@ -95,35 +100,53 @@ Responsible for:
 
 Explore the application interfaces and different system modules.
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221007.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221007.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221210.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221210.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221433.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221433.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221608.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221608.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221653.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221653.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221740.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221740.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221807.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221807.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221841.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221841.png" width="85%" />
+</p>
 
-\<p align="center">   \<img src="Screenshots/Screenshot%202026-12-09%20221930.png" width="85%" /> \</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20221930.png" width="85%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="Screenshots/Screenshot%202026-12-09%20222046.png" width="85%" />
-\</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20222046.png" width="85%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="Screenshots/Screenshot%202026-12-09%20222124.png" width="85%" />
-\</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20222124.png" width="85%" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="Screenshots/Screenshot%202026-12-09%20222222.png" width="85%" />
-\</p>
+<p align="center">
+  <img src="Screenshots/Screenshot%202026-12-09%20222222.png" width="85%" />
+</p>
 
 ---
 
@@ -210,8 +233,8 @@ Computer Science Student – Zagazig University
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with C# and .NET\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Learning, Building, and Improving.\</sub>
-\</p>
+<p align="center">
+  <strong>Built with C# and .NET</strong>
+  <br/>
+  <sub>Learning, Building, and Improving.</sub>
+</p>
